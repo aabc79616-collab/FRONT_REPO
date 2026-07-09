@@ -4,7 +4,8 @@ import { useNavigate } from "react-router-dom";
 export default function AdminSide() {
   const [students, setStudents] = useState([]);
   const [showform, setShowform] = useState(false);
-const navigate = useNavigate();
+   const navigate = useNavigate();
+
   const [cne , setCnee] = useState("");
   const [name , setNamee] = useState("");
    const [email , setEmaill] = useState("");
@@ -113,6 +114,10 @@ const navigate = useNavigate();
           🎓 School Management
         </h2>
 
+<div>
+  <input type="text" placeholder="search by cne"  />
+  <button>🔎</button>
+</div>
         <div style={{ display: "flex", gap: "12px" }}>
           <button
             onClick={handldisplayform}
